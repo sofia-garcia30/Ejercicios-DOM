@@ -1,0 +1,278 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #ffe6f2;
+  color: #5a004a;
+  text-align: center;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+section {
+  border: 2px solid #ffb6c1;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 600px;
+  background: #fff0f5;
+  box-shadow: 0 0 10px #ffb6c1;
+}
+
+button {
+  background: #ff80aa;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #ff4d88;
+}
+
+
+
+/*ejercicio2*/
+.dark-mode {
+  background-color: #2b002b;
+  color: #ffd6f5;
+}
+
+.dark-mode section {
+  background-color: #4a004a;
+  border-color: #ff80cc;
+}
+
+.dark-mode button {
+  background-color: #cc3399;
+}
+
+
+
+/*ejercicio3*/
+.miniaturas img {
+  width: 80px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.miniaturas img:hover {
+  transform: scale(1.2);
+}
+
+.imagen-grande-container {
+  display: none;
+  position: relative;
+}
+
+.imagen-grande-container img {
+  width: 200px;
+  border-radius: 10px;
+}
+
+#btnCerrarImagen {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+
+
+/*ejercicio4*/
+#hora {
+  font-size: 2em;
+  font-weight: bold;
+}
+
+
+
+/*ejercicio5*/
+#figura {
+  width: 50px;
+  height: 50px;
+  background-color: #ff66b2;
+  position: absolute;
+  border-radius: 50%;
+  display: none;
+}
+
+
+
+/*ejercicio6*/
+#progreso {
+  width: 80%;
+  height: 15px;
+  background-color: #ffd6e8;
+  border-radius: 10px;
+  margin: 10px auto;
+  overflow: hidden;
+}
+
+#barraProgreso {
+  height: 100%;
+  width: 0%;
+  background-color: #ff66b2;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+#contador {
+  font-weight: bold;
+  color: #b30059;
+}
+
+
+
+/*ejercicio7*/
+.campo {
+  border: 2px solid #ffb6c1;
+  border-radius: 8px;
+  padding: 8px;
+  width: 80%;
+  margin-top: 5px;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.campo:focus {
+  outline: none;
+  border-color: #ff66a3;
+  box-shadow: 0 0 8px #ff99c8;
+}
+
+.campo.valido {
+  border-color: #cc33cc;
+  box-shadow: 0 0 10px #ff99dd;
+}
+
+.campo.invalido {
+  border-color: #ff4d6d;
+  box-shadow: 0 0 10px #ff99a3;
+}
+
+.error {
+  color: #cc0066;
+  font-size: 0.9em;
+  margin-bottom: 8px;
+  height: 1em;
+}
+
+
+
+/*ejercicio8*/
+#pantalla {
+  background: #ffe6f0;
+  border: 2px solid #ff99c8;
+  padding: 10px;
+  min-height: 30px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+#botones button {
+  width: 50px;
+  height: 50px;
+  margin: 5px;
+}
+
+
+
+/*ejercicio9*/
+#texto-magico {
+  text-align: center;
+  margin-top: 40px;
+}
+
+#texto-magico h2 {
+  margin-bottom: 10px;
+}
+
+#entradaMagica {
+  padding: 10px 15px;
+  border: 2px solid #ff80b3;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  transition: box-shadow 0.3s ease;
+}
+
+#entradaMagica:focus {
+  box-shadow: 0 0 10px #ff99cc;
+}
+
+#salidaMagica {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #cc0066;
+  min-height: 40px;
+  animation: flotar 2s ease-in-out infinite alternate;
+}
+
+@keyframes brilloTitulo {
+  from {
+    text-shadow: 0 0 5px #ff99c8, 0 0 10px #ff66b3;
+  }
+  to {
+    text-shadow: 0 0 20px #ffb6c1, 0 0 40px #ff99cc;
+  }
+}
+
+@keyframes flotar {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-5px);
+  }
+}
+
+.vocal {
+  color: #ff4da6;
+  animation: resplandorVocal 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes resplandorVocal {
+  0% {
+    text-shadow: 0 0 5px #ff99cc;
+  }
+  100% {
+    text-shadow: 0 0 15px #ff66b3;
+  }
+}
+
+.consonante {
+  color: #660033;
+}
+
+.numero {
+  color: #3399ff;
+  animation: brilloNumero 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes brilloNumero {
+  0% {
+    text-shadow: 0 0 5px #66ccff;
+  }
+  100% {
+    text-shadow: 0 0 15px #3399ff;
+  }
+}
+
+
+
+/*ejercicio10*/
+.menu .subopciones {
+  display: none;
+  list-style: none;
+  padding: 0;
+}
+
+.menu .subopciones li {
+  background: #ffcce0;
+  padding: 5px;
+  border-radius: 6px;
+  margin: 3px 0;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio DOM</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <h1>Ejercicios DOM</h1>
+
+  <!--ejercicio1-->
+  <section id="tareas">
+    <h2>1. Lista Interactiva de Tareas</h2>
+    <input id="entradaTarea" type="text" placeholder="Escribe una tarea">
+    <button id="btnAgregarTarea">Agregar tarea</button>
+    <p id="mensajeError"></p>
+    <ul id="listaTareas"></ul>
+  </section>
+
+
+
+  <!--ejercicio2-->
+  <section id="tema">
+    <h2>2. Cambiador de Tema</h2>
+    <button id="btnCambiarTema">Cambiar tema</button>
+  </section>
+
+
+
+  <!--ejercicio3-->
+  <section id="galeria">
+    <h2>3. Galería con Ampliación</h2>
+    <div class="imagen-grande-container">
+      <img id="imagenGrande" src="" alt="">
+      <button id="btnCerrarImagen">Cerrar</button>
+    </div>
+    <div class="miniaturas">
+      <img src="assets/cielo1.jpg" alt="cielo">
+      <img src="assets/cielo2.jpg" alt="cielo">
+      <img src="assets/cielo8.jpg" alt="cielo">
+    </div>
+  </section>
+
+
+
+  <!--ejercicio4-->
+  <section id="reloj">
+    <h2>4. Reloj Digital</h2>
+    <div id="hora"></div>
+  </section>
+
+
+
+  <!--ejercicio5-->
+  <section id="juego">
+    <h2>5. Juego de Clic Rápido</h2>
+    <button id="btnIniciarJuego">Iniciar juego</button>
+    <p>Puntaje: <span id="puntaje">0</span> | Tiempo: <span id="tiempo">30</span>s</p>
+    <div id="figura"></div>
+  </section>
+
+
+
+  <!--ejercicio6-->
+  <section id="quiz">
+  <h2>6. Quiz Interactivo</h2>
+  <div id="progreso">
+    <div id="barraProgreso"></div>
+  </div>
+  <p id="contador"></p>
+  <p id="pregunta"></p>
+  <div id="opciones"></div>
+  <p id="resultadoQuiz"></p>
+</section>
+
+
+
+  <!--ejercicio7-->
+<section id="formulario">
+  <h2>7. Formulario con Validación</h2>
+  <form id="formValidacion">
+    <label>Nombre:
+      <input type="text" id="nombre" class="campo">
+    </label>
+    <p class="error" id="errorNombre"></p>
+
+    <label>Correo:
+      <input type="email" id="correo" class="campo">
+    </label>
+    <p class="error" id="errorCorreo"></p>
+
+    <label>Contraseña:
+      <input type="password" id="password" class="campo">
+    </label>
+    <p class="error" id="errorPassword"></p>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+
+
+  <!--ejercicio8-->
+  <section id="calculadora">
+    <h2>8. Calculadora Simple</h2>
+    <div id="pantalla"></div>
+    <div id="botones"></div>
+  </section>
+
+
+
+  <!--ejercicio9-->
+<section id="texto-magico">
+  <h2>9. Texto mágico</h2>
+  <input
+    type="text"
+    id="entradaMagica"
+    placeholder="Escribe algo mágico..."
+  />
+  <div id="salidaMagica"></div>
+</section>
+
+
+
+  <!--ejercicio10-->
+  <section id="menuDinamico">
+    <h2>10. Menú Desplegable Dinámico</h2>
+    <div class="menu">
+      <div class="opcion">
+        <button class="principal">Opción 1</button>
+        <ul class="subopciones">
+          <li>Sub 1.1</li>
+          <li>Sub 1.2</li>
+        </ul>
+      </div>
+      <div class="opcion">
+        <button class="principal">Opción 2</button>
+        <ul class="subopciones">
+          <li>Sub 2.1</li>
+          <li>Sub 2.2</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
